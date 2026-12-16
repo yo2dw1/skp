@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "SKP Harian 5D",
+  "short_name": "SKP 5D",
+  "description": "Laporan kinerja harian untuk e-Kinerja BKN. © Yoyok Dwi Kurniarahman (@yo2dwi)",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070b1d",
+  "theme_color": "#112a66",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
